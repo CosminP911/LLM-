@@ -1,0 +1,49 @@
+:root{
+  --bg:#0b1020; --panel:#121a2d; --ink:#eaf1ff; --muted:#9bb0d6;
+  --border:#233354; --accent:#2a57ff; --shadow:0 10px 30px rgba(0,0,0,.25);
+  --r:14px;
+}
+*{box-sizing:border-box}
+html,body,#root{height:100%}
+body{
+  margin:0; color:var(--ink);
+  background:
+    radial-gradient(1100px 700px at -10% -10%, #17224a 0, transparent 60%),
+    radial-gradient(900px 600px at 110% 10%, #143868 0, transparent 55%),
+    linear-gradient(180deg, #0a0f24, #0b1020 50%, #0b1020);
+  font:16px/1.5 system-ui,Segoe UI,Roboto,Inter,Arial,sans-serif
+}
+.page{display:grid;min-height:100%}
+.container{max-width:980px;margin:36px auto;padding:0 18px}
+.header h1{margin:0 0 6px;font-size:28px;letter-spacing:.2px}
+.subtitle{margin:0;color:var(--muted)}
+.toolbar{display:flex;align-items:center;gap:14px;margin:20px 0}
+.checkbox{display:inline-flex;gap:8px;align-items:center;user-select:none}
+.textarea{
+  width:100%;background:var(--panel);color:var(--ink);border:1px solid var(--border);
+  border-radius:var(--r);padding:12px;outline:none;resize:vertical;box-shadow:var(--shadow)
+}
+.textarea:focus{border-color:var(--accent)}
+.row{display:flex;gap:10px;align-items:center;margin-top:10px}
+.audio{width:100%;max-width:420px}
+.btn{
+  background:linear-gradient(180deg,#1a2850,#182446);
+  color:var(--ink);border:1px solid var(--border);border-radius:12px;padding:10px 14px;
+  cursor:pointer;transition:transform .06s ease,box-shadow .2s ease;box-shadow:var(--shadow)
+}
+.btn:hover{transform:translateY(-1px)}
+.btn:disabled{opacity:.6;cursor:not-allowed}
+.btn-primary{background:linear-gradient(180deg,#2a57ff,#1f42c7);border-color:#2343c0}
+.btn-secondary{background:linear-gradient(180deg,#28324d,#1d2741)}
+.card{
+  background:linear-gradient(180deg,rgba(20,28,50,.8),rgba(14,20,40,.85));
+  border:1px solid var(--border);border-radius:var(--r);padding:16px;margin-top:18px;box-shadow:var(--shadow)
+}
+.answer{white-space:pre-wrap}
+.muted{color:var(--muted)}
+.cover{
+  margin-top:10px;width:100%;max-width:680px;border-radius:12px;border:1px solid var(--border);
+  display:block;box-shadow:var(--shadow)
+}
+.footer{margin-top:24px;font-size:13px}
+code{background:#0b1430;padding:2px 6px;border-radius:6px;border:1px solid #16224b}
