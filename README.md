@@ -48,12 +48,12 @@ EMBED_BACKEND=bm25       # light & local
 IMAGE_ENABLED=false
 STT_ENABLED=false
 
-# If you have a compatible OpenAI key/endpoint, you can also set:
-# OPENAI_API_KEY=sk-...
-# OPENAI_BASE_URL=https://api.openai.com/v1   # or your company gateway
-# CHAT_MODEL=gpt-4o-mini
-# IMAGE_MODEL=gpt-image-1
-# STT_MODEL=whisper-1
+If you have a compatible OpenAI key/endpoint, you can also set:
+OPENAI_API_KEY=sk-...
+OPENAI_BASE_URL=https://api.openai.com/v1   # or your company gateway
+CHAT_MODEL=gpt-4o-mini
+IMAGE_MODEL=gpt-image-1
+STT_MODEL=whisper-1
 
 
 ℹ️ If your key looks like sk-svcacct-… and you don’t have a company gateway, public endpoints often return 401. Keep USE_LLM=false, IMAGE_ENABLED=false, STT_ENABLED=false and the app will still work.
