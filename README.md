@@ -89,13 +89,16 @@ Then in .env:
 
 ___________________________________________________
 PS. Scripts cheat-sheet (Windows / PowerShell)
-# backend
+backend
+
 python run_api.py
 
-# frontend
+frontend
+
 cd frontend
 npm run dev
 
-# rebuild index
+rebuild index
+
 python prep_index.py
 ____________________________________________________
